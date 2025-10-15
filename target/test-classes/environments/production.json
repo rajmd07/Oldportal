@@ -1,0 +1,10 @@
+{
+  "name": "production",
+  "baseUrl": "https://www.example.com",
+  "apiUrl": "https://api.example.com",
+  "browser": "chromium",
+  "headless": true,
+  "slowMoMs": 0,
+  "defaultTimeoutMs": 30000,
+  "trace": false
+}

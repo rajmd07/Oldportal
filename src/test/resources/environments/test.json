@@ -1,0 +1,10 @@
+{
+  "name": "test",
+  "baseUrl": "https://example.com",
+  "apiUrl": "https://api-test.example.com",
+  "browser": "chromium",
+  "headless": true,
+  "slowMoMs": 0,
+  "defaultTimeoutMs": 30000,
+  "trace": true
+}
