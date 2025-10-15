@@ -1,0 +1,5 @@
+/workspace/src/test/java/com/example/playwright/core/BaseTest.java
+/workspace/src/test/java/com/example/playwright/core/ConfigLoader.java
+/workspace/src/test/java/com/example/playwright/core/EnvConfig.java
+/workspace/src/test/java/com/example/playwright/core/PlaywrightFactory.java
+/workspace/src/test/java/com/example/playwright/tests/ExampleTest.java
